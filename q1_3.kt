@@ -9,6 +9,10 @@ fun greetings(name: String, age: Int) {
 }
 
 fun main() {
-    greetings("John", 20)
-    greetings("Sarah", 16)
+    print("Enter your name: ")
+    val name = readln()
+    print("Enter your age: ")
+    val age = readln().toInt()
+    greetings(name, age)
+    
 }
